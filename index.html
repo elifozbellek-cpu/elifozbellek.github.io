@@ -33,6 +33,7 @@ p{margin:0 0 .8em}ul{margin:.4em 0 0;padding-left:1.1em}li{margin:.25em 0}
 .btn{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border-radius:999px;font-weight:600;font-size:15px;text-decoration:none}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
+<script src="photos.js"></script>
 </head>
 <body>
 
@@ -59,6 +60,7 @@ nav a[href="#activities"]{--pill:#e6e1fa;--pillink:#4a3c94}
   <div class="wrap">
     <a class="me" href="#top">Elif Özbellek</a>
     <div class="links">
+      <a href="brain.html" class="funlink wait">✨ Fun version</a>
       <a href="#about">About</a>
       <a href="#research">Research</a>
       <a href="#projects">Projects</a>
@@ -261,6 +263,19 @@ h3.sub:first-child{margin-top:0}
 .card:hover{transform:translateY(-3px);box-shadow:0 12px 28px #0f253318}
 .card h3{font-size:20px;line-height:1.25;margin:6px 0 10px;font-stretch:104%}
 .card p{font-size:16px;color:var(--mute);flex:1}
+.card .cimg{margin:-16px -18px 12px;height:clamp(80px,8vw,104px);border-radius:13px 13px 0 0;overflow:hidden;background:var(--line)}
+.card .cimg img{display:block;width:100%;height:100%;object-fit:cover}
+.card .cimg.empty{display:grid;place-items:center;background:none;border-bottom:2px dashed var(--line);font:500 13px/1 var(--sans);color:var(--mute)}
+.cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.card{padding:16px 18px 14px}
+.card h3{font-size:17px;margin:4px 0 6px}
+.card p{font-size:14.5px;line-height:1.5}
+.card .aw{font-size:12.5px;padding-top:8px;margin-bottom:10px}
+.card .more{font-size:13.5px}
+.card p{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;flex:0 0 auto;margin-bottom:auto}
+.card .aw{margin-top:12px}
+@media(max-width:560px){.card .date{font-size:12px;white-space:normal}}
+@media(max-width:560px){.cards{gap:10px}.card{padding:12px 12px 12px}.card .cimg{margin:-12px -12px 10px;height:72px}.card h3{font-size:15px}.card p{display:none}.card .aw{display:none}}
 .card .more{font:600 15px/1 var(--sans);color:var(--acc);margin-top:6px}
 .card .aw{list-style:none;padding:12px 0 0;margin:0 0 14px;border-top:1px solid var(--line);font:600 13.5px/1.35 var(--sans);color:var(--acc)}
 .card .aw li{position:relative;padding-left:16px;margin:0 0 6px}
@@ -317,6 +332,7 @@ li.win{list-style:none;position:relative}
             <li>Competed at the 2025 Haliç and Bosphorus Regionals.</li>
           </ul>
         </div>
+      <div class="pics" data-pics="tubitech"></div>
       </article>
       <!-- ---------- Takım: SAGAN Teams ---------- -->
       <article class="row">
@@ -330,6 +346,7 @@ li.win{list-style:none;position:relative}
             <li>Competed in the International Ministry of National Education (MEB) Robotics Competition 2025.</li>
           </ul>
         </div>
+      <div class="pics" data-pics="sagan"></div>
       </article>
 
       <!-- ---------- Münazara ve kulüpler ---------- -->
@@ -342,6 +359,7 @@ li.win{list-style:none;position:relative}
           <li>Regional finalist, MEB High School Debate Tournament.</li>
           <li>Also competed in the Yeşilay Inter-High School Debate Tournament (2023, 2024) and the BİLGEBZE Inter-High School Debate Competition.</li>
         </ul></div>
+      <div class="pics" data-pics="debate"></div>
       </article>
       <!-- ---------- Kulüp: ToBeTAC ---------- -->
       <article class="row">
@@ -354,6 +372,7 @@ li.win{list-style:none;position:relative}
             <li>Organised a sustainability panel with speakers from the UN Food and Agriculture Organization (FAO), UNICEF and Özyeğin University.</li>
           </ul>
         </div>
+      <div class="pics" data-pics="tobetac"></div>
       </article>
 
       <!-- ---------- Sosyal sorumluluk projeleri ---------- -->
@@ -363,17 +382,20 @@ li.win{list-style:none;position:relative}
         <article>
           <h3>Beyond Water magazine</h3><span class="date">2025</span>
           <p>With the TÜRKGÖK Association and my FRC team, we produced a Braille magazine about aquatic life for blind and low-vision readers. It was distributed to 18 schools across Türkiye that serve students with visual impairments.</p>
-        </article>
+        <div class="pics" data-pics="beyond-water"></div>
+      </article>
       <!-- ---------- Star Girls of Science ---------- -->
         <article>
           <h3>Star Girls of Science</h3><span class="date">2025 – 2026</span>
           <p>In an MEB-approved project promoting equal opportunities for girls, I taught middle school students for one semester together with other students from my school.</p>
-        </article>
+        <div class="pics" data-pics="teaching"></div>
+      </article>
       <!-- ---------- Women’STEAM ---------- -->
         <article>
           <h3>Women’STEAM magazine</h3><span class="date">2024 – 2025</span>
           <p>My FRC team’s annual magazine on women scientists and gender inequality in STEM. I edited the inaugural 2024 issue and wrote for the 2025 issue.</p>
-        </article>
+        <div class="pics" data-pics="womensteam"></div>
+      </article>
       </div>
 
       <!-- ---------- Ödüller ve programlar (ödül eklemek için <li> satırını kopyala) ---------- -->
@@ -428,8 +450,32 @@ li.win{list-style:none;position:relative}
 .pnav a span{display:block;font-weight:500;font-size:13px;color:var(--mute);margin-bottom:4px}
 .pnav a.next{text-align:right}
 </style>
+
+<!-- ======================================================================
+     FOTOĞRAF ALANLARI (fotoğraflar photos.js dosyasından gelir)
+     ====================================================================== -->
+<style>
+.phead{position:relative;overflow:hidden;isolation:isolate}
+.phead .cover{position:absolute;inset:0;background:center/cover no-repeat;z-index:-2}
+.phead .shade{position:absolute;inset:0;background:#000;opacity:0;z-index:-1;transition:opacity .6s ease}
+.phead.has-cover{background:#0c0c0c;min-height:min(62vh,520px);display:flex;align-items:flex-end}
+.phead.has-cover .wrap{width:100%}
+.phead.has-cover .shade{opacity:var(--shade,.78)}
+.phead.has-cover:hover .shade{opacity:.4}
+.phead.empty-cover{background:repeating-linear-gradient(135deg,#17664f 0 18px,#1b7059 18px 36px)}
+.phead.empty-cover::after{content:"cover photo goes here (photos.js)";position:absolute;right:16px;top:14px;font:600 12px/1 var(--sans);color:#d4f0e6;opacity:.7}
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,150px),1fr));gap:12px;margin-top:28px}
+.gallery figure,.pics figure{margin:0}
+.gallery img,.pics img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;background:var(--line)}
+.gallery figcaption,.pics figcaption{font:500 13px/1.4 var(--sans);color:var(--mute);margin-top:6px}
+.pics{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,150px),1fr));gap:10px;margin-top:14px}
+.pics:empty,.gallery:empty{display:none}
+.slot{aspect-ratio:4/3;border-radius:10px;border:2px dashed var(--line);display:grid;place-items:center;font:500 12.5px/1.3 var(--sans);color:var(--mute);text-align:center;padding:8px}
+.hero.has-photo{background:linear-gradient(#245d87e6,#245d87cc),var(--heroimg) center/cover no-repeat}
+</style>
 <article id="project" hidden>
-  <header class="phead">
+  <header class="phead" id="pHead">
+    <div class="cover" id="pCover" aria-hidden="true"></div><div class="shade" aria-hidden="true"></div>
     <div class="wrap">
       <a class="back" href="#projects">← All projects</a>
       <h1 id="pTitle"></h1>
@@ -545,13 +591,19 @@ footer{background:#245d87;color:#e4f1f9;font:14px/1.5 var(--sans);padding:22px 0
   $('presList').innerHTML = PRESENTATIONS.map(([y, t, w]) =>
     `<li><span class="date">${esc(y)}</span><span><i>${esc(t)}</i><span class="what">${esc(w)}</span></span></li>`).join('');
 
-  // Project cards
+  // Project cards: photo on top of each card (photos.js: first photo, else the cover)
+  const cardPic = id => {
+    const d = (window.PHOTOS || {})[id] || {}, src = (d.photos && d.photos[0] && d.photos[0][0]) || d.cover;
+    if (src) return `<div class="cimg"><img src="${esc(src)}" alt="" loading="lazy"></div>`;
+    return window.SHOW_EMPTY_SLOTS ? '<div class="cimg empty">photo (photos.js)</div>' : '';
+  };
   $('cards').innerHTML = PROJECTS.map(p => `
     <a class="card" href="#${esc(p.id)}">
+      ${cardPic(p.id)}
       <span class="date">${esc(p.dates)}${p.status ? ' · ' + esc(p.status) : ''}</span>
       <h3>${esc(p.title)}</h3>
       <p>${esc(p.teaser)}</p>
-      ${p.awards.length ? `<ul class="aw">${p.awards.map(a => `<li>${esc(a)}</li>`).join('')}</ul>` : ''}
+      ${p.awards.length ? `<ul class="aw">${p.awards.slice(0, 1).map(a => `<li>${esc(a)}</li>`).join('')}</ul>` : ''}
       <span class="more">Read project summary</span>
     </a>`).join('');
 
@@ -569,12 +621,25 @@ footer{background:#245d87;color:#e4f1f9;font:14px/1.5 var(--sans);padding:22px 0
 
   // Project page
   const home = $('home'), page = $('project');
+  const PH = window.PHOTOS || {}, EMPTY = !!window.SHOW_EMPTY_SLOTS;
+  const fig = ([src, cap]) => `<figure><img src="${esc(src)}" alt="${esc(cap || '')}" loading="lazy">${cap ? `<figcaption>${esc(cap)}</figcaption>` : ''}</figure>`;
+  const slots = n => EMPTY ? Array.from({length: n}, () => '<div class="slot">photo<br>(photos.js)</div>').join('') : '';
+  const gallery = id => { const ph = (PH[id] && PH[id].photos) || []; return ph.length ? ph.map(fig).join('') : slots(3); };
+  document.querySelectorAll('[data-pics]').forEach(el => { el.innerHTML = gallery(el.dataset.pics); });
+  if (PH.hero) { const h = document.getElementById('top'); h.classList.add('has-photo'); h.style.setProperty('--heroimg', `url("${PH.hero.replace(/"/g, '%22')}")`); }
+
   const showProject = p => {
     const i = PROJECTS.indexOf(p), prev = PROJECTS[i - 1], next = PROJECTS[i + 1];
     document.title = p.title + ' | Elif Özbellek';
     $('pTitle').textContent = p.title;
     $('pMeta').textContent = p.dates + (p.status ? ' · ' + p.status : '');
     $('pTags').innerHTML = p.tags.map(t => `<span>${esc(t)}</span>`).join('');
+    const cover = (PH[p.id] && PH[p.id].cover) || '';
+    const head = $('pHead');
+    head.classList.toggle('has-cover', !!cover);
+    head.classList.toggle('empty-cover', !cover && EMPTY);
+    $('pCover').style.backgroundImage = cover ? `url("${cover.replace(/"/g, '%22')}")` : '';
+    head.style.setProperty('--shade', .78);
     $('pSummary').innerHTML = p.summary.map(s => `<p>${esc(s)}</p>`).join('');
     const block = (title, items) => items && items.length ? `<div><h3 class="sub">${title}</h3><ul>${items.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>` : '';
     $('pSide').innerHTML = block('Awards', p.awards) + block('Presented at', p.presented);
@@ -612,6 +677,13 @@ footer{background:#245d87;color:#e4f1f9;font:14px/1.5 var(--sans);padding:22px 0
       }
     }
   };
+  // the dark layer over the cover photo opens as you scroll (or hover)
+  addEventListener('scroll', () => {
+    const head = $('pHead');
+    if (page.hidden || !head.classList.contains('has-cover')) return;
+    const k = Math.min(1, scrollY / (head.offsetHeight * .7));
+    head.style.setProperty('--shade', (.78 - .6 * k).toFixed(2));
+  }, {passive: true});
   addEventListener('hashchange', route);
   route();
 
@@ -702,6 +774,114 @@ footer{background:#245d87;color:#e4f1f9;font:14px/1.5 var(--sans);padding:22px 0
   stop(pts[0], 28, 'Nazilli', 'where it all started');
   stop(pts[mi], -38, 'TÜBİTAK Science High School', 'one of 90 students nationwide');
   stop(pts[pts.length - 1], -46, 'Next: engineering abroad', 'as an international student');
+}
+</script>
+
+<!-- ======================================================================
+     BÖLÜM: DİSKO TOPU (sağ üstten iner; tıklayınca eğlenceli sürüm brain.html açılır)
+     ====================================================================== -->
+<style>
+.disco{position:fixed;top:0;right:clamp(14px,4vw,48px);z-index:50;display:flex;flex-direction:column;align-items:center;text-decoration:none;animation:discoDrop 1.6s cubic-bezier(.3,1.5,.5,1) .5s both}
+.disco .cord{width:2px;height:clamp(62px,9vh,96px);background:linear-gradient(#cfd6dc,#8c959c)}
+.disco .ball{position:relative;width:clamp(54px,6vw,72px);aspect-ratio:1;animation:discoGlow 2.4s ease-in-out infinite}
+.disco .ball svg{width:100%;height:100%;display:block;animation:discoSpin 8s linear infinite}
+.disco .tw{position:absolute;width:14px;height:14px;background:#fff;clip-path:polygon(50% 0,60% 40%,100% 50%,60% 60%,50% 100%,40% 60%,0 50%,40% 40%);animation:twinkle 1.8s ease-in-out infinite}
+.disco .tw:nth-of-type(1){top:-6px;left:-8px}.disco .tw:nth-of-type(2){top:30%;right:-12px;animation-delay:.6s;width:10px;height:10px}.disco .tw:nth-of-type(3){bottom:-4px;left:10%;animation-delay:1.1s;width:9px;height:9px}
+.disco .say{margin-top:10px;font:700 12.5px/1.2 "Archivo",system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;padding:8px 12px;border-radius:999px;background:#0f2533;color:#fff;white-space:nowrap;position:relative;overflow:hidden;box-shadow:0 0 0 0 #ff63d8aa;animation:sayPulse 2.4s ease-in-out infinite}
+.disco .say::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,transparent 30%,#ffffffb0 50%,transparent 70%);transform:translateX(-120%);animation:shine 2.6s ease-in-out infinite 1.8s}
+.disco:hover .say{background:#ff63d8;color:#141414}
+.disco:focus-visible{outline:3px solid #ff63d8;outline-offset:4px;border-radius:12px}
+.disco.gone{animation:discoUp .9s cubic-bezier(.5,-.4,.7,.6) forwards}
+@keyframes discoUp{from{transform:none}to{transform:translateY(-320px)}}
+nav .links a.funlink{color:#cfe5f4;font-size:14px;opacity:.85;transition:opacity .6s}
+/* menüdeki yazı disko topu çekilince gelir */
+nav .links a.funlink.wait{opacity:0;pointer-events:none;visibility:hidden}
+nav .links a.funlink:hover{opacity:1;color:#fff}
+@keyframes discoDrop{from{transform:translateY(-260px)}to{transform:none}}
+@keyframes discoSpin{to{transform:rotate(360deg)}}
+@keyframes discoGlow{0%,100%{filter:drop-shadow(0 0 6px #ffffffaa) drop-shadow(0 0 14px #ff63d866)}50%{filter:drop-shadow(0 0 12px #fff) drop-shadow(0 0 26px #ff63d8cc)}}
+@keyframes twinkle{0%,100%{opacity:0;transform:scale(.3) rotate(0)}50%{opacity:1;transform:scale(1) rotate(45deg)}}
+@keyframes sayPulse{0%,100%{box-shadow:0 0 0 0 #ff63d855}50%{box-shadow:0 0 18px 4px #ff63d8aa}}
+@keyframes shine{0%{transform:translateX(-120%)}45%,100%{transform:translateX(120%)}}
+/* geçiş: parlama + patlama */
+.burst{position:fixed;inset:0;z-index:100;pointer-events:none;overflow:hidden}
+.burst .flash{position:absolute;inset:0;background:radial-gradient(circle at var(--bx) var(--by),#fff 0,#ffd6f3 22%,#ff63d8 65%);opacity:0;animation:flash .95s ease-in forwards}
+.burst .rays{position:absolute;left:var(--bx);top:var(--by);width:10px;height:10px;transform:translate(-50%,-50%);border-radius:50%;background:repeating-conic-gradient(#ffffffcc 0 6deg,transparent 6deg 18deg);animation:rays .95s ease-out forwards}
+.burst i{position:absolute;left:var(--bx);top:var(--by);width:9px;height:9px;background:var(--c);clip-path:polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%);animation:spark .9s cubic-bezier(.1,.8,.3,1) forwards}
+@keyframes flash{0%{opacity:0}35%{opacity:.85}100%{opacity:1}}
+@keyframes rays{to{width:340vmax;height:340vmax;opacity:.2;transform:translate(-50%,-50%) rotate(40deg)}}
+@keyframes spark{to{transform:translate(var(--dx),var(--dy)) scale(var(--s)) rotate(200deg);opacity:0}}
+@media(max-width:640px){.disco .say{font-size:11px;padding:7px 10px}.disco .cord{height:70px}}
+@media (prefers-reduced-motion:reduce){.disco,.disco *,.disco .say::after{animation:none!important}}
+</style>
+<a class="disco" id="disco" href="brain.html" aria-label="Click for the fun version of this site">
+  <span class="cord"></span>
+  <span class="ball">
+    <svg viewBox="0 0 100 100" aria-hidden="true">
+      <defs>
+        <radialGradient id="dg" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#ffffff"/><stop offset=".45" stop-color="#c9d1d8"/><stop offset="1" stop-color="#5f6a73"/></radialGradient>
+        <clipPath id="dc"><circle cx="50" cy="50" r="46"/></clipPath>
+      </defs>
+      <circle cx="50" cy="50" r="46" fill="url(#dg)"/>
+      <g clip-path="url(#dc)" id="tiles"></g>
+      <g clip-path="url(#dc)" fill="none" stroke="#4b555e" stroke-width=".9" opacity=".55" id="gridl"></g>
+      <ellipse cx="34" cy="30" rx="12" ry="8" fill="#fff" opacity=".75"/>
+    </svg>
+    <span class="tw"></span><span class="tw"></span><span class="tw"></span>
+  </span>
+  <span class="say">✨ click for fun version</span>
+</a>
+<script>
+{
+  // disco ball tiles: a grid of facets, some catching the light
+  const NS = 'http://www.w3.org/2000/svg';
+  const tiles = document.getElementById('tiles'), gl = document.getElementById('gridl');
+  const pal = ['#ffffff', '#ffd6f3', '#d8f1ff', '#f2f4f6', '#ff9be6', '#a9b4bd'];
+  for (let y = 4; y < 96; y += 8) for (let x = 4; x < 96; x += 8) {
+    if (Math.random() < .55) continue;
+    const r = document.createElementNS(NS, 'rect');
+    r.setAttribute('x', x); r.setAttribute('y', y); r.setAttribute('width', 7.2); r.setAttribute('height', 7.2);
+    r.setAttribute('fill', pal[(Math.random() * pal.length) | 0]); r.setAttribute('opacity', (.35 + Math.random() * .55).toFixed(2));
+    tiles.appendChild(r);
+  }
+  for (let k = 0; k <= 100; k += 8) {
+    const h = document.createElementNS(NS, 'path'); h.setAttribute('d', `M0 ${k}H100`); gl.appendChild(h);
+    const v = document.createElementNS(NS, 'path'); v.setAttribute('d', `M${k} 0V100`); gl.appendChild(v);
+  }
+
+  // click: flash + sparkle burst from the ball, then open the fun version
+  const disco = document.getElementById('disco');
+  // not clicked? after a while the ball goes back up; the quiet "Fun version" link in the menu stays
+  let leaveT;
+  const fun = document.querySelector('nav .funlink');
+  const leave = () => { disco.classList.add('gone'); setTimeout(() => { disco.hidden = true; fun.classList.remove('wait'); }, 950); };
+  const wait = ms => { clearTimeout(leaveT); leaveT = setTimeout(leave, ms); };
+  wait(9000);
+  disco.addEventListener('pointerenter', () => clearTimeout(leaveT));
+  disco.addEventListener('pointerleave', () => wait(4000));
+  const go = (e, el) => {
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    e.preventDefault();
+    const b = (disco.hidden ? el : disco.querySelector('.ball')).getBoundingClientRect();
+    const box = document.createElement('div');
+    box.className = 'burst';
+    box.style.setProperty('--bx', (b.left + b.width / 2) + 'px');
+    box.style.setProperty('--by', (b.top + b.height / 2) + 'px');
+    const cols = ['#ff63d8', '#ffffff', '#ffc21a', '#7fd0ff', '#ff9be6', '#c1b6f4'];
+    let html = '<div class="rays"></div><div class="flash"></div>';
+    for (let i = 0; i < 46; i++) {
+      const a = Math.random() * Math.PI * 2, d = 120 + Math.random() * Math.max(innerWidth, innerHeight) * .7;
+      html += `<i style="--c:${cols[i % cols.length]};--dx:${(Math.cos(a) * d).toFixed(0)}px;--dy:${(Math.sin(a) * d).toFixed(0)}px;--s:${(1 + Math.random() * 2.5).toFixed(2)};animation-delay:${(Math.random() * .12).toFixed(2)}s"></i>`;
+    }
+    box.innerHTML = html;
+    document.body.appendChild(box);
+    try { sessionStorage.setItem('fromDisco', '1'); } catch (_) {}
+    setTimeout(() => { location.href = 'brain.html'; }, 950);
+  };
+  disco.addEventListener('click', e => go(e, disco));
+  document.querySelector('nav .funlink').addEventListener('click', e => go(e, e.currentTarget));
+  // coming back with the browser's back button: remove the old burst
+  addEventListener('pageshow', () => document.querySelectorAll('.burst').forEach(x => x.remove()));
 }
 </script>
 </body>
